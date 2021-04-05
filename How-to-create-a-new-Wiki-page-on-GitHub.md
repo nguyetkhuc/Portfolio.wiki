@@ -21,6 +21,6 @@ You will need a **browser**, a **GitHub account**, and a **repository**. View ho
 Once you complete the above steps, you will have created a Wiki page.
 ## Example
 Your new page should look like this
-(add image)
+![](https://user-images.githubusercontent.com/79337409/113587328-e899fd00-962e-11eb-8081-0d70e81cffde.png)
 # Reference
 Learn more [about GitHub](https://github.com/about).
