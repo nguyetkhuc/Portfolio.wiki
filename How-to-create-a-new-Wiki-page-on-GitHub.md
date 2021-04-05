@@ -3,5 +3,21 @@ GitHub is a Web-based Git version control repository hosting service. It provide
 feature requests, task management, and wiki pages for every project.
 # Task
 Create a new page in the Wiki section.
-# Prerequisites
-You will need a **browser**, a **GitHub account**, and a **repository**. View how to create a repository 
+## Summary
+In this section, you will learn how to create a Wiki page in your repository on GitHub.
+## Prerequisites
+You will need a **browser**, a **GitHub account**, and a **repository**. View how to create a repository [here](https://github.com/nguyetkhuc/Technical-Writing/wiki/How-to-create-a-repository-on-GitHub).
+## Steps
+1. Log into your GitHub account.
+2. On the upper right corner, select your profile picture.
+3. From the drop-down menu, select "Your repositories".
+4. Select the repository in which you want to create a Wiki page.
+5. Select "Wiki" from the displayed functions.
+6. On the right side of the screen, choose "New Page".
+7. Enter the title of your page in the first text field.
+8. Enter your page contents in the main text field.
+9. Choose "Save Page" on the bottom right corner when you are done.
+## Result
+Once you complete the above steps, you will have created a Wiki page.
+## Example
+
