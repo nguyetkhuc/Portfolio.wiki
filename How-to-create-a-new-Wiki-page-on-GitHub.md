@@ -1,11 +1,12 @@
 # Table of Contents
 1. [Overview](#Overview)
-2. [Summary](#summary)
-3. [Prerequisites](#prerequisites)
-4. [Steps](#steps)
-5. [Results](#results)
-6. [Example](#example)
-7. [Reference](#Reference)
+2. [Task](#Task)
+3. [Summary](#summary)
+4. [Prerequisites](#prerequisites)
+5. [Steps](#steps)
+6. [Results](#results)
+7. [Example](#example)
+8. [Reference](#Reference)
 # Overview
 GitHub is a Web-based Git version control repository hosting service. It provides access control and several collaboration features such as bug tracking, 
 feature requests, task management, and wiki pages for every project.
